@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Landing from "./pages/Landing";
 import BookAnAppointment from "./pages/BookAnAppointment";
-import Login from "./pages/Admin/Login";
+import Login from "./pages/Login";
 import BarberDashboard from "./pages/Barbers/BarberDashboard";
 import AdminDashboard from "./pages/Admin/AdminDashboard";
 // import { supabase } from "./utils/supabase";

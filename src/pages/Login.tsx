@@ -1,14 +1,14 @@
 import { useState } from "react";
 import { useFormik } from "formik";
-import * as Yup from "yup";
+// import * as Yup from "yup";
 import { useNavigate } from "react-router-dom";
 
 type Role = "admin" | "barber";
 
-const validationSchema = Yup.object({
-  email: Yup.string().email("Enter a valid email").required("Email is required"),
-  password: Yup.string().min(6, "Password must be at least 6 characters").required("Password is required"),
-});
+// const validationSchema = Yup.object({
+//   email: Yup.string().email("Enter a valid email").required("Email is required"),
+//   password: Yup.string().min(6, "Password must be at least 6 characters").required("Password is required"),
+// });
 
 export default function Login() {
   const navigate = useNavigate();
@@ -18,7 +18,7 @@ export default function Login() {
 
   const formik = useFormik({
     initialValues: { email: "", password: "" },
-    validationSchema,
+    // validationSchema,
     onSubmit: async (values, helpers) => {
       setLoginError(null);
       // TODO: replace with real auth call
